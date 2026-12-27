@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.vexffa.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MouseMixin", "ZoomMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
