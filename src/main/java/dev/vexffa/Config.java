@@ -13,12 +13,15 @@ public class Config {
         public boolean on = true;
         public int x, y;
         public float scale = 1f;
+        public boolean background = true, shadow = true, label = true;
+        public int color = 0;
         Module() {}
         Module(int x, int y) { this.x = x; this.y = y; }
     }
 
     public int theme = 0;
-    public boolean background = true;
+    public boolean cape = true, customMenu = true;
+    public int capeStyle = 0;
     public boolean toggleSprint = false;
     public LinkedHashMap<String, Module> modules = new LinkedHashMap<>();
 
@@ -40,6 +43,12 @@ public class Config {
         c.modules.putIfAbsent("Keystrokes", new Module(5, 75));
         c.modules.putIfAbsent("Armor", new Module(5, 150));
         c.modules.putIfAbsent("Potions", new Module(120, 5));
+        c.modules.putIfAbsent("Clock", new Module(120, 75));
+        c.modules.putIfAbsent("Speed", new Module(120, 92));
+        c.modules.putIfAbsent("Direction", new Module(120, 109));
+        c.modules.putIfAbsent("Session", new Module(120, 126));
+        c.modules.putIfAbsent("Server", new Module(120, 143));
+        c.modules.putIfAbsent("Items", new Module(120, 160));
         return c;
     }
 
